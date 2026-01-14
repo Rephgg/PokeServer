@@ -1,0 +1,15 @@
+Desde el terminal cambiar a la carpeta donde se encuentra el pokemon, Ejemplo: 
+
+cd C:\Users\Alejandrinh0\Desktop\Pokemon\pokemon-showdown-master
+
+Desde esa carpeta, iniciar el servidor local
+
+npm start
+
+Abrir otro CMD y ejecutar
+
+cloudflared tunnel --url http://localhost:8020/
+
+la url depende del puerto donde se asigne el localhost.
+
+Importante tener descargado cloudflared y node en la versión que está acá en el git.
